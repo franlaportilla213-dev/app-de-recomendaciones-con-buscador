@@ -1,5 +1,5 @@
-const SUPABASE_URL = "https://vbaxdbbfbyyeeefymtjn.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_ZnzoHDRra9Zzj0eqi7RjJA_MbjX9nkf";
+const SUPABASE_URL = "https://ipqbnqhhisjcqlfmoish.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_mtQvmLb95Mr1T_b8HUYSjQ_kNN5uU3r";
 
 if (!window.supabase) {
   throw new Error("No se cargó la librería de Supabase. Revisá la conexión a internet.");
